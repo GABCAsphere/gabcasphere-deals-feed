@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-06T05:16:13+00:00",
+ "updated_at": "2026-12-08T05:17:57+00:00",
  "promos": [
   {
    "id": 2,
@@ -37,7 +37,7 @@
      "emoji": "🚕",
      "label": "Airport transfer",
      "brand": "Kiwitaxi",
-     "url": "https://kiwitaxi.tpo.lu/cQlDHqV0"
+     "url": "https://kiwitaxi.tpo.lu/uhzpr6ZQ"
     },
     {
      "category": "esim",
@@ -47,7 +47,7 @@
      "url": "https://airalo.tpo.lu/dhgE6BdY",
      "price_from": 4.0,
      "currency": "USD",
-     "price_as_of": "6 Dec 2026",
+     "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
     },
     {
@@ -81,7 +81,7 @@
      "emoji": "🚕",
      "label": "Airport transfer",
      "brand": "Kiwitaxi",
-     "url": "https://kiwitaxi.tpo.lu/xemxQ4gC"
+     "url": "https://kiwitaxi.tpo.lu/qMdKMX2n"
     },
     {
      "category": "esim",
@@ -91,15 +91,8 @@
      "url": "https://airalo.tpo.lu/SlqyotkW",
      "price_from": 4.0,
      "currency": "USD",
-     "price_as_of": "6 Dec 2026",
+     "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
-    },
-    {
-     "category": "other",
-     "emoji": "🧳",
-     "label": "Luggage storage",
-     "brand": "Radical Storage",
-     "url": "https://radicalstorage.tpo.lu/ve4AdVJW"
     }
    ]
   },
@@ -135,7 +128,7 @@
      "url": "https://airalo.tpo.lu/2DI6Aqso",
      "price_from": 4.0,
      "currency": "USD",
-     "price_as_of": "6 Dec 2026",
+     "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
     },
     {
@@ -169,7 +162,7 @@
      "emoji": "🚕",
      "label": "Airport transfer",
      "brand": "Kiwitaxi",
-     "url": "https://kiwitaxi.tpo.lu/X5cwL8BJ"
+     "url": "https://kiwitaxi.tpo.lu/BmueX9q6"
     },
     {
      "category": "esim",
@@ -179,7 +172,7 @@
      "url": "https://airalo.tpo.lu/laytHwix",
      "price_from": 4.0,
      "currency": "USD",
-     "price_as_of": "6 Dec 2026",
+     "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
     },
     {
@@ -213,7 +206,7 @@
      "emoji": "🚕",
      "label": "Airport transfer",
      "brand": "Kiwitaxi",
-     "url": "https://kiwitaxi.tpo.lu/FDybUfH4"
+     "url": "https://kiwitaxi.tpo.lu/ipWBY2IJ"
     },
     {
      "category": "esim",
@@ -223,15 +216,8 @@
      "url": "https://airalo.tpo.lu/Nn8n6LsT",
      "price_from": 4.0,
      "currency": "USD",
-     "price_as_of": "6 Dec 2026",
+     "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
-    },
-    {
-     "category": "other",
-     "emoji": "🧳",
-     "label": "Luggage storage",
-     "brand": "Radical Storage",
-     "url": "https://radicalstorage.tpo.lu/ym3KIZOt"
     }
    ]
   },
@@ -244,13 +230,6 @@
      "label": "Tours & tickets",
      "brand": "Tiqets",
      "url": "https://tiqets.tpo.lu/s8i73ffA"
-    },
-    {
-     "category": "other",
-     "emoji": "🧳",
-     "label": "Luggage storage",
-     "brand": "Radical Storage",
-     "url": "https://radicalstorage.tpo.lu/Lv1X9hQn"
     }
    ]
   },
@@ -276,7 +255,7 @@
      "emoji": "🚕",
      "label": "Airport transfer",
      "brand": "Kiwitaxi",
-     "url": "https://kiwitaxi.tpo.lu/9nU5sNCU"
+     "url": "https://kiwitaxi.tpo.lu/M8CiUs03"
     },
     {
      "category": "esim",
@@ -286,7 +265,7 @@
      "url": "https://airalo.tpo.lu/sK0dEuzV",
      "price_from": 4.0,
      "currency": "USD",
-     "price_as_of": "6 Dec 2026",
+     "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
     },
     {
@@ -295,13 +274,6 @@
      "label": "Car hire",
      "brand": "Localrent.com",
      "url": "https://localrent.tpo.lu/Z8I0KsGF"
-    },
-    {
-     "category": "other",
-     "emoji": "🧳",
-     "label": "Luggage storage",
-     "brand": "Radical Storage",
-     "url": "https://radicalstorage.tpo.lu/LsEaBE5f"
     }
    ]
   },
@@ -337,7 +309,7 @@
      "url": "https://airalo.tpo.lu/ibYOD5Xi",
      "price_from": 4.0,
      "currency": "USD",
-     "price_as_of": "6 Dec 2026",
+     "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
     },
     {
@@ -371,7 +343,7 @@
      "emoji": "🚕",
      "label": "Airport transfer",
      "brand": "Kiwitaxi",
-     "url": "https://kiwitaxi.tpo.lu/jDqEx9Sr"
+     "url": "https://kiwitaxi.tpo.lu/bHh4SETp"
     },
     {
      "category": "esim",
@@ -381,7 +353,7 @@
      "url": "https://airalo.tpo.lu/BnctBoiY",
      "price_from": 5.5,
      "currency": "USD",
-     "price_as_of": "6 Dec 2026",
+     "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
     },
     {
@@ -425,7 +397,7 @@
      "url": "https://airalo.tpo.lu/r4bgU5SQ",
      "price_from": 4.0,
      "currency": "USD",
-     "price_as_of": "6 Dec 2026",
+     "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
     },
     {
@@ -476,7 +448,7 @@
      "url": "https://airalo.tpo.lu/q10asNMk",
      "price_from": 4.0,
      "currency": "USD",
-     "price_as_of": "6 Dec 2026",
+     "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
     },
     {
@@ -485,13 +457,6 @@
      "label": "Car hire",
      "brand": "Economybookings.com",
      "url": "https://economybookings.tpo.lu/Uqyqg5Ox"
-    },
-    {
-     "category": "other",
-     "emoji": "🧳",
-     "label": "Luggage storage",
-     "brand": "Radical Storage",
-     "url": "https://radicalstorage.tpo.lu/49W1fRXF"
     }
    ]
   },
@@ -517,7 +482,7 @@
      "emoji": "🚕",
      "label": "Airport transfer",
      "brand": "Kiwitaxi",
-     "url": "https://kiwitaxi.tpo.lu/joflP1Iy"
+     "url": "https://kiwitaxi.tpo.lu/b3xsiDqN"
     },
     {
      "category": "esim",
@@ -527,7 +492,7 @@
      "url": "https://airalo.tpo.lu/k83qwQxN",
      "price_from": 4.0,
      "currency": "USD",
-     "price_as_of": "6 Dec 2026",
+     "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
     },
     {
@@ -571,7 +536,7 @@
      "url": "https://airalo.tpo.lu/r9nG4mSS",
      "price_from": 4.0,
      "currency": "USD",
-     "price_as_of": "6 Dec 2026",
+     "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
     },
     {
@@ -634,7 +599,7 @@
      "url": "https://airalo.tpo.lu/nSlvEXZb",
      "price_from": 4.0,
      "currency": "USD",
-     "price_as_of": "6 Dec 2026",
+     "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
     }
    ]
@@ -661,7 +626,7 @@
      "emoji": "🚕",
      "label": "Airport transfer",
      "brand": "Kiwitaxi",
-     "url": "https://kiwitaxi.tpo.lu/qvGkfjyw"
+     "url": "https://kiwitaxi.tpo.lu/8giygAGs"
     },
     {
      "category": "esim",
@@ -671,7 +636,7 @@
      "url": "https://airalo.tpo.lu/6s6n8gx4",
      "price_from": 4.0,
      "currency": "USD",
-     "price_as_of": "6 Dec 2026",
+     "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
     },
     {
@@ -715,7 +680,7 @@
      "url": "https://airalo.tpo.lu/9pwFAcn2",
      "price_from": 4.0,
      "currency": "USD",
-     "price_as_of": "6 Dec 2026",
+     "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
     }
    ]
@@ -752,7 +717,7 @@
      "url": "https://airalo.tpo.lu/wAG5N9Cb",
      "price_from": 7.0,
      "currency": "USD",
-     "price_as_of": "6 Dec 2026",
+     "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
     }
    ]
@@ -779,7 +744,7 @@
      "emoji": "🚕",
      "label": "Airport transfer",
      "brand": "Kiwitaxi",
-     "url": "https://kiwitaxi.tpo.lu/UjX8BYin"
+     "url": "https://kiwitaxi.tpo.lu/EEFcIt3L"
     },
     {
      "category": "esim",
@@ -789,7 +754,7 @@
      "url": "https://airalo.tpo.lu/JqryiH27",
      "price_from": 4.0,
      "currency": "USD",
-     "price_as_of": "6 Dec 2026",
+     "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
     },
     {
@@ -830,7 +795,7 @@
      "emoji": "🚕",
      "label": "Airport transfer",
      "brand": "Kiwitaxi",
-     "url": "https://kiwitaxi.tpo.lu/LsPkcDP8"
+     "url": "https://kiwitaxi.tpo.lu/NRntUWzZ"
     },
     {
      "category": "esim",
@@ -840,7 +805,7 @@
      "url": "https://airalo.tpo.lu/kynYkc76",
      "price_from": 4.5,
      "currency": "USD",
-     "price_as_of": "6 Dec 2026",
+     "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
     },
     {
@@ -874,7 +839,7 @@
      "emoji": "🚕",
      "label": "Airport transfer",
      "brand": "Kiwitaxi",
-     "url": "https://kiwitaxi.tpo.lu/fhY4Rog6"
+     "url": "https://kiwitaxi.tpo.lu/HffgkyHb"
     },
     {
      "category": "esim",
@@ -884,7 +849,7 @@
      "url": "https://airalo.tpo.lu/N5MYxqCC",
      "price_from": 4.0,
      "currency": "USD",
-     "price_as_of": "6 Dec 2026",
+     "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
     },
     {
@@ -947,7 +912,7 @@
      "url": "https://airalo.tpo.lu/Em7X9jra",
      "price_from": 4.0,
      "currency": "USD",
-     "price_as_of": "6 Dec 2026",
+     "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
     },
     {
@@ -991,7 +956,7 @@
      "url": "https://airalo.tpo.lu/DVO3ftv7",
      "price_from": 45.0,
      "currency": "USD",
-     "price_as_of": "6 Dec 2026",
+     "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
     }
    ]
@@ -1018,7 +983,7 @@
      "emoji": "🚕",
      "label": "Airport transfer",
      "brand": "Kiwitaxi",
-     "url": "https://kiwitaxi.tpo.lu/21dn3v1S"
+     "url": "https://kiwitaxi.tpo.lu/ygfOlVoo"
     },
     {
      "category": "esim",
@@ -1028,7 +993,7 @@
      "url": "https://airalo.tpo.lu/KbyZj3tH",
      "price_from": 4.0,
      "currency": "USD",
-     "price_as_of": "6 Dec 2026",
+     "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
     },
     {
@@ -1081,7 +1046,7 @@
      "emoji": "🚕",
      "label": "Airport transfer",
      "brand": "Kiwitaxi",
-     "url": "https://kiwitaxi.tpo.lu/6In3DcdS"
+     "url": "https://kiwitaxi.tpo.lu/CtjQus7D"
     },
     {
      "category": "esim",
@@ -1091,7 +1056,7 @@
      "url": "https://airalo.tpo.lu/2wNqAvcr",
      "price_from": 7.0,
      "currency": "USD",
-     "price_as_of": "6 Dec 2026",
+     "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
     },
     {
@@ -1125,7 +1090,7 @@
      "emoji": "🚕",
      "label": "Airport transfer",
      "brand": "Kiwitaxi",
-     "url": "https://kiwitaxi.tpo.lu/CTMp14K3"
+     "url": "https://kiwitaxi.tpo.lu/ENUQIBJL"
     },
     {
      "category": "esim",
@@ -1135,15 +1100,8 @@
      "url": "https://airalo.tpo.lu/zVcNWM1I",
      "price_from": 4.0,
      "currency": "USD",
-     "price_as_of": "6 Dec 2026",
+     "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
-    },
-    {
-     "category": "other",
-     "emoji": "🧳",
-     "label": "Luggage storage",
-     "brand": "Radical Storage",
-     "url": "https://radicalstorage.tpo.lu/ssoSq7h5"
     }
    ]
   },
@@ -1169,7 +1127,7 @@
      "emoji": "🚕",
      "label": "Airport transfer",
      "brand": "Kiwitaxi",
-     "url": "https://kiwitaxi.tpo.lu/5xtcnkKU"
+     "url": "https://kiwitaxi.tpo.lu/6yrjVpbR"
     },
     {
      "category": "esim",
@@ -1179,15 +1137,8 @@
      "url": "https://airalo.tpo.lu/YxkTt0r7",
      "price_from": 4.0,
      "currency": "USD",
-     "price_as_of": "6 Dec 2026",
+     "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
-    },
-    {
-     "category": "other",
-     "emoji": "🧳",
-     "label": "Luggage storage",
-     "brand": "Radical Storage",
-     "url": "https://radicalstorage.tpo.lu/wfpbk8QX"
     }
    ]
   },
@@ -1213,7 +1164,7 @@
      "emoji": "🚕",
      "label": "Airport transfer",
      "brand": "Kiwitaxi",
-     "url": "https://kiwitaxi.tpo.lu/em7iKrhR"
+     "url": "https://kiwitaxi.tpo.lu/4PhlLuBN"
     },
     {
      "category": "esim",
@@ -1223,7 +1174,7 @@
      "url": "https://airalo.tpo.lu/F4kU7YcH",
      "price_from": 8.0,
      "currency": "USD",
-     "price_as_of": "6 Dec 2026",
+     "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
     },
     {
@@ -1267,15 +1218,8 @@
      "url": "https://airalo.tpo.lu/Is3sVwjy",
      "price_from": 4.0,
      "currency": "USD",
-     "price_as_of": "6 Dec 2026",
+     "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
-    },
-    {
-     "category": "other",
-     "emoji": "🧳",
-     "label": "Luggage storage",
-     "brand": "Radical Storage",
-     "url": "https://radicalstorage.tpo.lu/LyRYrLmb"
     }
    ]
   },
@@ -1311,7 +1255,7 @@
      "url": "https://airalo.tpo.lu/68jrolTw",
      "price_from": 5.0,
      "currency": "USD",
-     "price_as_of": "6 Dec 2026",
+     "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
     }
    ]
@@ -1338,7 +1282,7 @@
      "emoji": "🚕",
      "label": "Airport transfer",
      "brand": "Kiwitaxi",
-     "url": "https://kiwitaxi.tpo.lu/s6466Uwa"
+     "url": "https://kiwitaxi.tpo.lu/IPfAnZYK"
     },
     {
      "category": "esim",
@@ -1348,7 +1292,7 @@
      "url": "https://airalo.tpo.lu/FvkRii8Y",
      "price_from": 4.0,
      "currency": "USD",
-     "price_as_of": "6 Dec 2026",
+     "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
     },
     {
@@ -1382,7 +1326,7 @@
      "emoji": "🚕",
      "label": "Airport transfer",
      "brand": "Kiwitaxi",
-     "url": "https://kiwitaxi.tpo.lu/EGZAdASu"
+     "url": "https://kiwitaxi.tpo.lu/82Y3xZhz"
     },
     {
      "category": "esim",
@@ -1392,15 +1336,8 @@
      "url": "https://airalo.tpo.lu/5Lx16aFp",
      "price_from": 4.0,
      "currency": "USD",
-     "price_as_of": "6 Dec 2026",
+     "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
-    },
-    {
-     "category": "other",
-     "emoji": "🧳",
-     "label": "Luggage storage",
-     "brand": "Radical Storage",
-     "url": "https://radicalstorage.tpo.lu/LdYWByRM"
     }
    ]
   },
@@ -1425,8 +1362,8 @@
      "category": "transfers",
      "emoji": "🚕",
      "label": "Airport transfer",
-     "brand": "Kiwitaxi",
-     "url": "https://kiwitaxi.tpo.lu/ijKCSB9S"
+     "brand": "GetTransfer.com",
+     "url": "https://gettransfer.tpo.lu/IYCD6VoZ"
     },
     {
      "category": "esim",
@@ -1436,7 +1373,7 @@
      "url": "https://airalo.tpo.lu/cD6IrowB",
      "price_from": 4.0,
      "currency": "USD",
-     "price_as_of": "6 Dec 2026",
+     "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
     },
     {
@@ -1445,13 +1382,6 @@
      "label": "Car hire",
      "brand": "Localrent.com",
      "url": "https://localrent.tpo.lu/WgXmMDrY"
-    },
-    {
-     "category": "other",
-     "emoji": "🧳",
-     "label": "Luggage storage",
-     "brand": "Radical Storage",
-     "url": "https://radicalstorage.tpo.lu/t4bhzdx1"
     }
    ]
   },
@@ -1487,7 +1417,7 @@
      "url": "https://airalo.tpo.lu/65FTk7ML",
      "price_from": 4.0,
      "currency": "USD",
-     "price_as_of": "6 Dec 2026",
+     "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
     }
    ]
@@ -1513,8 +1443,8 @@
      "category": "transfers",
      "emoji": "🚕",
      "label": "Airport transfer",
-     "brand": "Kiwitaxi",
-     "url": "https://kiwitaxi.tpo.lu/SJQ4Bf1e"
+     "brand": "GetTransfer.com",
+     "url": "https://gettransfer.tpo.lu/QhhBNqaC"
     },
     {
      "category": "esim",
@@ -1524,7 +1454,7 @@
      "url": "https://airalo.tpo.lu/2t9v7u0z",
      "price_from": 4.0,
      "currency": "USD",
-     "price_as_of": "6 Dec 2026",
+     "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
     },
     {
@@ -1558,7 +1488,7 @@
      "emoji": "🚕",
      "label": "Airport transfer",
      "brand": "Kiwitaxi",
-     "url": "https://kiwitaxi.tpo.lu/4rS8wTj1"
+     "url": "https://kiwitaxi.tpo.lu/W6FKlCSJ"
     },
     {
      "category": "esim",
@@ -1568,7 +1498,7 @@
      "url": "https://airalo.tpo.lu/EbtXw5WC",
      "price_from": 4.0,
      "currency": "USD",
-     "price_as_of": "6 Dec 2026",
+     "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
     },
     {
@@ -1577,13 +1507,6 @@
      "label": "Car hire",
      "brand": "Localrent.com",
      "url": "https://localrent.tpo.lu/KsajKfFc"
-    },
-    {
-     "category": "other",
-     "emoji": "🧳",
-     "label": "Luggage storage",
-     "brand": "Radical Storage",
-     "url": "https://radicalstorage.tpo.lu/CrppP5kb"
     }
    ]
   },
@@ -1609,7 +1532,7 @@
      "emoji": "🚕",
      "label": "Airport transfer",
      "brand": "Kiwitaxi",
-     "url": "https://kiwitaxi.tpo.lu/rtZEuvKX"
+     "url": "https://kiwitaxi.tpo.lu/pHSlQJNT"
     },
     {
      "category": "esim",
@@ -1619,7 +1542,7 @@
      "url": "https://airalo.tpo.lu/5abczeHL",
      "price_from": 4.0,
      "currency": "USD",
-     "price_as_of": "6 Dec 2026",
+     "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
     },
     {
@@ -1660,7 +1583,7 @@
      "emoji": "🚕",
      "label": "Airport transfer",
      "brand": "Kiwitaxi",
-     "url": "https://kiwitaxi.tpo.lu/2N059lZy"
+     "url": "https://kiwitaxi.tpo.lu/URJdXdc2"
     },
     {
      "category": "esim",
@@ -1670,7 +1593,7 @@
      "url": "https://airalo.tpo.lu/X8miwY9v",
      "price_from": 4.0,
      "currency": "USD",
-     "price_as_of": "6 Dec 2026",
+     "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
     },
     {
@@ -1714,7 +1637,7 @@
      "url": "https://airalo.tpo.lu/Pz7Jz9OC",
      "price_from": 4.0,
      "currency": "USD",
-     "price_as_of": "6 Dec 2026",
+     "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
     },
     {
@@ -1747,8 +1670,8 @@
      "category": "transfers",
      "emoji": "🚕",
      "label": "Airport transfer",
-     "brand": "Kiwitaxi",
-     "url": "https://kiwitaxi.tpo.lu/wQw66PlS"
+     "brand": "GetTransfer.com",
+     "url": "https://gettransfer.tpo.lu/GtqjuHiV"
     },
     {
      "category": "esim",
@@ -1758,7 +1681,7 @@
      "url": "https://airalo.tpo.lu/RBj0xhgY",
      "price_from": 4.0,
      "currency": "USD",
-     "price_as_of": "6 Dec 2026",
+     "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
     },
     {
@@ -1802,7 +1725,7 @@
      "url": "https://airalo.tpo.lu/QVE55f77",
      "price_from": 4.0,
      "currency": "USD",
-     "price_as_of": "6 Dec 2026",
+     "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
     },
     {
@@ -1846,7 +1769,7 @@
      "url": "https://airalo.tpo.lu/2OLzgEwg",
      "price_from": 4.0,
      "currency": "USD",
-     "price_as_of": "6 Dec 2026",
+     "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
     },
     {
@@ -1880,7 +1803,7 @@
      "emoji": "🚕",
      "label": "Airport transfer",
      "brand": "Kiwitaxi",
-     "url": "https://kiwitaxi.tpo.lu/i30RapNw"
+     "url": "https://kiwitaxi.tpo.lu/II2xF15I"
     },
     {
      "category": "esim",
@@ -1890,7 +1813,7 @@
      "url": "https://airalo.tpo.lu/BrOBEfh6",
      "price_from": 4.0,
      "currency": "USD",
-     "price_as_of": "6 Dec 2026",
+     "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
     },
     {
@@ -1924,7 +1847,7 @@
      "emoji": "🚕",
      "label": "Airport transfer",
      "brand": "Kiwitaxi",
-     "url": "https://kiwitaxi.tpo.lu/ejHv7cRs"
+     "url": "https://kiwitaxi.tpo.lu/upoE5grY"
     },
     {
      "category": "esim",
@@ -1934,7 +1857,7 @@
      "url": "https://airalo.tpo.lu/llSEicSC",
      "price_from": 4.0,
      "currency": "USD",
-     "price_as_of": "6 Dec 2026",
+     "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
     },
     {
@@ -1968,7 +1891,7 @@
      "emoji": "🚕",
      "label": "Airport transfer",
      "brand": "Kiwitaxi",
-     "url": "https://kiwitaxi.tpo.lu/2H68kp5i"
+     "url": "https://kiwitaxi.tpo.lu/5uACYtFz"
     },
     {
      "category": "esim",
@@ -1978,7 +1901,7 @@
      "url": "https://airalo.tpo.lu/arEJNks1",
      "price_from": 4.5,
      "currency": "USD",
-     "price_as_of": "6 Dec 2026",
+     "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
     },
     {
@@ -2022,7 +1945,7 @@
      "url": "https://airalo.tpo.lu/zdBu7MYa",
      "price_from": 4.0,
      "currency": "USD",
-     "price_as_of": "6 Dec 2026",
+     "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
     },
     {
@@ -2063,7 +1986,7 @@
      "emoji": "🚕",
      "label": "Airport transfer",
      "brand": "Kiwitaxi",
-     "url": "https://kiwitaxi.tpo.lu/cnxsFtXK"
+     "url": "https://kiwitaxi.tpo.lu/RpfKbOyR"
     },
     {
      "category": "esim",
@@ -2073,7 +1996,7 @@
      "url": "https://airalo.tpo.lu/sr2h4Det",
      "price_from": 4.0,
      "currency": "USD",
-     "price_as_of": "6 Dec 2026",
+     "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
     },
     {
@@ -2117,7 +2040,7 @@
      "url": "https://airalo.tpo.lu/rdOxJj3k",
      "price_from": 4.0,
      "currency": "USD",
-     "price_as_of": "6 Dec 2026",
+     "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
     },
     {
@@ -2151,7 +2074,7 @@
      "emoji": "🚕",
      "label": "Airport transfer",
      "brand": "Kiwitaxi",
-     "url": "https://kiwitaxi.tpo.lu/PsbVV7em"
+     "url": "https://kiwitaxi.tpo.lu/rbsDVZnc"
     },
     {
      "category": "esim",
@@ -2161,7 +2084,7 @@
      "url": "https://airalo.tpo.lu/ubRUHJe9",
      "price_from": 7.0,
      "currency": "USD",
-     "price_as_of": "6 Dec 2026",
+     "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
     },
     {
@@ -2195,7 +2118,7 @@
      "emoji": "🚕",
      "label": "Airport transfer",
      "brand": "Kiwitaxi",
-     "url": "https://kiwitaxi.tpo.lu/LpjuAD3A"
+     "url": "https://kiwitaxi.tpo.lu/okL2zw2S"
     },
     {
      "category": "esim",
@@ -2205,7 +2128,7 @@
      "url": "https://airalo.tpo.lu/PC58SHZi",
      "price_from": 4.5,
      "currency": "USD",
-     "price_as_of": "6 Dec 2026",
+     "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
     },
     {
@@ -2249,7 +2172,7 @@
      "url": "https://airalo.tpo.lu/txLRcFUg",
      "price_from": 4.0,
      "currency": "USD",
-     "price_as_of": "6 Dec 2026",
+     "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
     },
     {
@@ -2293,7 +2216,7 @@
      "url": "https://airalo.tpo.lu/IcHWq8Qv",
      "price_from": 4.0,
      "currency": "USD",
-     "price_as_of": "6 Dec 2026",
+     "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
     },
     {
@@ -2327,7 +2250,7 @@
      "emoji": "🚕",
      "label": "Airport transfer",
      "brand": "Kiwitaxi",
-     "url": "https://kiwitaxi.tpo.lu/5CvWf5Ra"
+     "url": "https://kiwitaxi.tpo.lu/DBOyG7mQ"
     },
     {
      "category": "esim",
@@ -2337,15 +2260,8 @@
      "url": "https://airalo.tpo.lu/fllIhGYP",
      "price_from": 4.0,
      "currency": "USD",
-     "price_as_of": "6 Dec 2026",
+     "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
-    },
-    {
-     "category": "other",
-     "emoji": "🧳",
-     "label": "Luggage storage",
-     "brand": "Radical Storage",
-     "url": "https://radicalstorage.tpo.lu/nIFeIND7"
     }
    ]
   },
@@ -2371,7 +2287,7 @@
      "emoji": "🚕",
      "label": "Airport transfer",
      "brand": "Kiwitaxi",
-     "url": "https://kiwitaxi.tpo.lu/3XPkeEJW"
+     "url": "https://kiwitaxi.tpo.lu/Ed7HSaXL"
     },
     {
      "category": "esim",
@@ -2381,7 +2297,7 @@
      "url": "https://airalo.tpo.lu/WNl7fw8K",
      "price_from": 4.0,
      "currency": "USD",
-     "price_as_of": "6 Dec 2026",
+     "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
     },
     {
