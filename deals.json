@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated_at": "2026-12-08T05:17:57+00:00",
+ "updated_at": "2026-12-09T05:16:47+00:00",
  "promos": [
   {
    "id": 2,
@@ -93,6 +93,13 @@
      "currency": "USD",
      "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
+    },
+    {
+     "category": "other",
+     "emoji": "🧳",
+     "label": "Luggage storage",
+     "brand": "Radical Storage",
+     "url": "https://radicalstorage.tpo.lu/ve4AdVJW"
     }
    ]
   },
@@ -218,6 +225,13 @@
      "currency": "USD",
      "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
+    },
+    {
+     "category": "other",
+     "emoji": "🧳",
+     "label": "Luggage storage",
+     "brand": "Radical Storage",
+     "url": "https://radicalstorage.tpo.lu/ym3KIZOt"
     }
    ]
   },
@@ -230,6 +244,13 @@
      "label": "Tours & tickets",
      "brand": "Tiqets",
      "url": "https://tiqets.tpo.lu/s8i73ffA"
+    },
+    {
+     "category": "other",
+     "emoji": "🧳",
+     "label": "Luggage storage",
+     "brand": "Radical Storage",
+     "url": "https://radicalstorage.tpo.lu/Lv1X9hQn"
     }
    ]
   },
@@ -274,6 +295,13 @@
      "label": "Car hire",
      "brand": "Localrent.com",
      "url": "https://localrent.tpo.lu/Z8I0KsGF"
+    },
+    {
+     "category": "other",
+     "emoji": "🧳",
+     "label": "Luggage storage",
+     "brand": "Radical Storage",
+     "url": "https://radicalstorage.tpo.lu/LsEaBE5f"
     }
    ]
   },
@@ -457,6 +485,13 @@
      "label": "Car hire",
      "brand": "Economybookings.com",
      "url": "https://economybookings.tpo.lu/Uqyqg5Ox"
+    },
+    {
+     "category": "other",
+     "emoji": "🧳",
+     "label": "Luggage storage",
+     "brand": "Radical Storage",
+     "url": "https://radicalstorage.tpo.lu/49W1fRXF"
     }
    ]
   },
@@ -1102,6 +1137,13 @@
      "currency": "USD",
      "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
+    },
+    {
+     "category": "other",
+     "emoji": "🧳",
+     "label": "Luggage storage",
+     "brand": "Radical Storage",
+     "url": "https://radicalstorage.tpo.lu/ssoSq7h5"
     }
    ]
   },
@@ -1139,6 +1181,13 @@
      "currency": "USD",
      "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
+    },
+    {
+     "category": "other",
+     "emoji": "🧳",
+     "label": "Luggage storage",
+     "brand": "Radical Storage",
+     "url": "https://radicalstorage.tpo.lu/wfpbk8QX"
     }
    ]
   },
@@ -1220,6 +1269,13 @@
      "currency": "USD",
      "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
+    },
+    {
+     "category": "other",
+     "emoji": "🧳",
+     "label": "Luggage storage",
+     "brand": "Radical Storage",
+     "url": "https://radicalstorage.tpo.lu/LyRYrLmb"
     }
    ]
   },
@@ -1338,6 +1394,13 @@
      "currency": "USD",
      "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
+    },
+    {
+     "category": "other",
+     "emoji": "🧳",
+     "label": "Luggage storage",
+     "brand": "Radical Storage",
+     "url": "https://radicalstorage.tpo.lu/LdYWByRM"
     }
    ]
   },
@@ -1382,6 +1445,13 @@
      "label": "Car hire",
      "brand": "Localrent.com",
      "url": "https://localrent.tpo.lu/WgXmMDrY"
+    },
+    {
+     "category": "other",
+     "emoji": "🧳",
+     "label": "Luggage storage",
+     "brand": "Radical Storage",
+     "url": "https://radicalstorage.tpo.lu/t4bhzdx1"
     }
    ]
   },
@@ -1507,6 +1577,13 @@
      "label": "Car hire",
      "brand": "Localrent.com",
      "url": "https://localrent.tpo.lu/KsajKfFc"
+    },
+    {
+     "category": "other",
+     "emoji": "🧳",
+     "label": "Luggage storage",
+     "brand": "Radical Storage",
+     "url": "https://radicalstorage.tpo.lu/CrppP5kb"
     }
    ]
   },
@@ -2262,6 +2339,13 @@
      "currency": "USD",
      "price_as_of": "8 Dec 2026",
      "price_source": "Airalo product feed"
+    },
+    {
+     "category": "other",
+     "emoji": "🧳",
+     "label": "Luggage storage",
+     "brand": "Radical Storage",
+     "url": "https://radicalstorage.tpo.lu/nIFeIND7"
     }
    ]
   },
